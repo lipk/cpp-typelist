@@ -1,0 +1,4 @@
+# HelpMake configuration.
+# hm -b    run build.
+
+InputFiles: tests.cpp
