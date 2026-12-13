@@ -150,6 +150,6 @@ struct type_list
     template<template<typename...> class U>
     using to = U<TS...>;
 
-    using to_tuple = to<std::tuple>;
+    using to_tuple = std::tuple<TS...>;
 };
 }
